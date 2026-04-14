@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan</title> 
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <form> 
+        <h1>Access level</h1>
+        <label for="Paid">Is Paid?</label>
+        <select name="Paid" id="isPaid">
+            <option value="true">True</option>
+            <option value="false">False</option>
+        </select>
+        
+        <label for="premium-basic">Is Premium or Basic</label>
+        <select name="premium-basic" id="isPremium-Basic">
+            <option value="premium">Premium</option>
+            <option value="basic">Basic</option>
+        </select>
+
+            <button type="button" onclick="accessLevel()">Send</button>
+
+            <p id="accessLevel"></p>
+    </form>
+    
+
+    <script src="js/index.js"></script>
+</body>
+</html>
